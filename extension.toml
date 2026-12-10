@@ -1,0 +1,8 @@
+id = "miku-islands"
+name = "Miku Islands"
+version = "0.1.0"
+schema_version = 1
+description = "A translucent dark theme for Zed with teal and pink accents, inspired by Hatsune Miku and built on JetBrains Islands Dark."
+repository = "https://github.com/D3ller/zed-miku-islands"
+authors = ["D3ller"]
+themes = ["themes/miku-islands.json"]
